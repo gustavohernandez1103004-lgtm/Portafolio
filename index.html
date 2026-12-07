@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <!-- Menu Encabezado -->
+    <div class="contenedor-header">
+        <header>
+            <div class="logo">
+                <a href="#">Tavo</a>
+            </div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#inicio" onclick="seleccionar()">INICIO</a></li>
+                    <li><a href="#sobremi" onclick="seleccionar()">SOBRE MI</a></li>
+                    <li><a href="#skills" onclick="seleccionar()">SKILLS</a></li>
+                    <li><a href="#curriculum" onclick="seleccionar()">CURRICULUM</a></li>
+                    <li><a href="#portafolio" onclick="seleccionar()">PORTAFOLIO</a></li>
+                    <li><a href="#modelo3d" onclick="seleccionar()">3D</a></li>
+                    <li><a href="#contacto" onclick="seleccionar()">CONTACTO</a></li>
+                </ul>
+            </nav>
+            <div class="nav-responsive" onclick="mostrarOcultarMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </header>
+    </div>
+
+    <!-- SECCION DE INICIO -->
+    <section id="inicio" class="inicio">
+        <video class="video-fondo" autoplay muted loop playsinline>
+            <source src="video/fondo.mp4" type="video/mp4">
+        </video>
+        <div class="contenido-banner">
+            <div class="contenedor-img">
+                <img src="img/Hero.jpg" alt="">
+            </div>
+            <h1>GUSTAVO HERNÁNDEZ</h1>
+            <h2>Ingeniero en Informatica</h2>
+            <div class="redes">
+                <a href="#" onclick="return false"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" onclick="return false"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" onclick="return false"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" onclick="return false"><i class="fa-brands fa-twitch"></i></a>
+                <a href="#" onclick="return false"><i class="fa-brands fa-discord"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION SOBRE MI -->
+    <section id="sobremi" class="sobremi">
+        <div class="contenido-seccion">
+            <h2>Sobre Mí</h2>
+            <p><span>Hola, soy Gustavo Hernández.</span> Soy alumno de la carrera de Ingenieria Informatica y este es mi Portafolio Personal. Esto forma parte de mi formación profesional en este mundo lleno de retos. Aqui se mostrara un poco mas sobre mí y de lo que soy capaz de lograr con mi dedicación y mi desempeño.</p>
+
+            <div class="fila">
+                <!--  datos personales -->
+                <div class="col">
+                    <h3>Datos Personales</h3>
+                    <ul>
+                        <li>
+                            <strong>Cumpleaños</strong>
+                            11-03-2004
+                        </li>
+                        <li>
+                            <strong>Teléfono</strong>
+                            487 123 4567
+                        </li>
+                        <li>
+                            <strong>Email</strong>
+                            blinded@gmail.com
+                        </li>
+                        <li>
+                            <strong>Website</strong>
+                            www.blinded.com
+                        </li>
+                        <li>
+                            <strong>Dirección</strong>
+                            117 El Refugio, CD. Fernández
+                        </li>
+                        <li>
+                            <strong>Cargo</strong>
+                            <span>Administador del Clan</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- intereses -->
+                <div class="col">
+                    <h3>Mis Intereses</h3>
+                    <div class="contenedor-intereses">
+                        <div class="interes">
+                            <i class="fa-solid fa-gamepad"></i>
+                            <span>JUEGOS</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-headphones"></i>
+                            <span>MUSICA</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-dumbbell"></i>
+                            <span>ENTRENAR</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-pencil"></i>
+                            <span>DIBUJAR</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-book"></i>
+                            <span>LIBROS</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-car"></i>
+                            <span>AUTOS</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-brands fa-dribbble"></i>
+                            <span>DEPORTES</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-camera"></i>
+                            <span>FOTOS</span>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            <button>
+                Descargar CV <i class="fa-solid fa-download"></i>
+                <span class="overlay"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- SECCION SKILLS -->
+    <section class="skills" id="skills">
+        <div class="contenido-seccion">
+            <h2>Skills</h2>
+            <div class="fila">
+                <!-- Technical Skill -->
+                <div class="col">
+                    <h3>Technical Skills</h3>
+                    <div class="skill">
+                        <span>Javascript</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>70%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>HTML & CSS</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>89%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Photoshop</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>80%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Dart</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>75%</span>
+                            </div>   
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Flutter</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>70%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Profesional Skills -->
+                <div class="col">
+                    <h3>Profesional Skills</h3>
+                    <div class="skill">
+                        <span>Comunicación</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>90%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Trabajo en Equipo</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>85%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Creatividad</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>80%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Dedicación</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>89%</span>
+                            </div>   
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Proyect Management</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>75%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION CURRICULUM -->
+    <section id="curriculum" class="curriculum">
+        <div class="contenido-seccion">
+            <h2>Curriculum</h2>
+            <div class="fila">
+                <div class="col izquierda">
+                    <h3>Educación</h3>
+                    <div class="item izq">
+                        <h4>Inglés</h4>
+                        <span class="casa">I T S R</span>
+                        <span class="fecha">2023 - 2027</span>
+                        <p>Aprendizaje del idioma inglés, desarrollando habilidades para leer, escribir, escuchar y mantener conversaciones. Con conocimientos de gramática, vocabulario y pronunciación, así como la capacidad de comprender textos y comunicar ideas en diferentes situaciones. También cuenta con práctica en la traducción de palabras y frases, comprensión de instrucciones y comunicación en contextos cotidianos.</p>
+                        <div class="conectori">
+                            <div class="circuitoi"></div>
+                        </div>
+                    </div>
+                    <div class="item izq">
+                        <h4>Fotografía y Edición </h4>
+                        <span class="casa">I T S R</span>
+                        <span class="fecha">2024 - 2025</span>
+                        <p>Desarrollo de habilidades en fotografía y edición de imágenes, aprendiendo a capturar fotografías de buena calidad mediante el uso adecuado de la iluminación, los ángulos y la composición. Con conocimientos en edición y retoque fotográfico, ajuste de brillo, contraste, colores y nitidez, así como el uso de diferentes herramientas digitales para mejorar las imágenes. Capacidad para transmitir ideas y emociones a través de fotografías, cuidando los detalles y buscando obtener resultados creativos y visualmente atractivos.</p>
+                        <div class="conectori">
+                            <div class="circuitoi"></div>
+                        </div>
+                    </div>
+                    <div class="item izq">
+                        <h4>Arte (Dibujo y Sombreado)</h4>
+                        <span class="casa">I T S R</span>
+                        <span class="fecha">2023 - 2024</span>
+                        <p>Desarrollo de habilidades artísticas mediante el dibujo a lápiz y diferentes técnicas de sombreado. Con conocimientos en proporciones, perspectiva, trazos, luces y sombras para dar volumen y profundidad a los dibujos. Capacidad para representar objetos y diferentes figuras, prestando atención a los detalles y buscando mejorar la calidad y realismo de cada trabajo. También cuenta con creatividad y facilidad para expresar ideas mediante el arte.</p>
+                        <div class="conectori">
+                            <div class="circuitoi"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col derecha">
+                    <h3>Experiencia de trabajo</h3>
+                    <div class="item der">
+                        <h4>Asesor de Ventas y Atención al Cliente</h4>
+                        <span class="casa">TecnoPlus Store</span>
+                        <span class="fecha">2025 - 2026</span>
+                        <p>Encargado de brindar atención y asesoramiento a los clientes sobre diferentes productos tecnológicos, ayudándoles a encontrar equipos y accesorios de acuerdo con sus necesidades. Apoyo en la revisión de mercancía, consulta de precios, actualización de productos y control de existencias. Participación en el registro de ventas, manejo de sistemas de punto de venta y resolución de dudas relacionadas con el funcionamiento de los productos.</p>
+                        <div class="conectord">
+                            <div class="circuitod"></div>
+                        </div>
+                    </div>
+                    <div class="item der">
+                        <h4>Auxiliar de Soporte Técnico</h4>
+                        <span class="casa">Centro de Cómputo Digital Solutions</span>
+                        <span class="fecha">2024 - 2025</span>
+                        <p>Encargado de brindar apoyo en el mantenimiento, revisión y correcto funcionamiento de equipos de cómputo, realizando diagnósticos para identificar y solucionar problemas relacionados con el hardware y software. Responsable de instalar, configurar y actualizar programas, sistemas operativos y diferentes herramientas informáticas. También realiza mantenimiento preventivo y limpieza de equipos, configuración de impresoras y otros periféricos, así como asistencia a usuarios que presentan dificultades técnicas. </p>
+                        <div class="conectord">
+                            <div class="circuitod"></div>
+                        </div>
+                    </div>
+                    <div class="item der">
+                        <h4>Auxiliar de inventario digital</h4>
+                        <span class="casa">Refacciones del Centro</span>
+                        <span class="fecha">2022 - 2023</span>
+                        <p>Encargado de apoyar en el registro, organización y actualización de los productos dentro del sistema digital de inventario. Realización de actividades como agregar nuevos artículos, asignar códigos, actualizar precios y revisar las existencias disponibles. Apoyo en el registro de entradas y salidas de mercancía, verificación de información y corrección de errores en los registros. Colaboración en la organización de productos y mantenimiento de la información para su búsqueda, consulta y control dentro del negocio.</p>
+                        <div class="conectord">
+                            <div class="circuitod"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION PORTAFOLIO -->
+    <section id="portafolio" class="portafolio">
+        <div class="contenido-seccion">
+            <h2>PORTAFOLIO</h2>
+            <div class="galeria">
+                <div class="proyecto">
+                    <img src="img/p1.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Comunicación y Escritura</h3>
+                        <p>Ingles</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="img/p2.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Emociones y Creatividad</h3>
+                        <p>Fotografía</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="img/p3.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Vulumen y Sombreado</h3>
+                        <p>Arte</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="img/p4.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Atención al Cliente</h3>
+                        <p>Ventas</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="img/p5.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Mantenimiento de Equipos</h3>
+                        <p>Soporte Técnico</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="img/p6.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Inventario Digital</h3>
+                        <p>Auxiliar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION 3D -->
+    <section id="modelo3d" class="modelo3d">
+            <h2>MODELO 3D</h2>
+            <div class="visor">
+                <iframe
+                title="Inverted Spear of Heaven - Toji"
+                src="https://sketchfab.com/models/978533f46b664479b173ce4392d20615/embed"
+                allow="autoplay; fullscreen; xr-spatial-tracking"
+                allowfullscreen
+                loading="lazy">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- SECCION CONTACTO -->
+    <section id="contacto" class="contacto">
+        <div class="contenido-seccion">
+            <h2>CONTACTO</h2>
+            <div class="fila">
+                <!-- Formulario -->
+                <div class="col">
+                    <input type="text" placeholder="Tú nombre">
+                    <input type="text" placeholder="Número teléfonico">
+                    <input type="text" placeholder="Dirección de correo">
+                    <input type="text" placeholder="Tema">
+                    <textarea name="" id="" cols="30" rows="10" placeholder="Mensaje"></textarea>
+                    <button>
+                        Enviar Mensaje<i class="fa-solid fa-paper-plane"></i>
+                        <span class="overlay"></span>
+                    </button>
+                </div>
+                <!-- Mapa -->
+                <div class="col">
+                    <img src="img/ubicacion.png" alt="">
+                    <div class="info"> 
+                        <ul>
+                            <li>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Centenario 117, Barrio Primero
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-mobile-screen"></i>
+                                Llamanos: 487 123 4567
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                Email: blinded@gmail.com
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <a href="#inicio" class="arriba">
+            <i class="fa-solid fa-angles-up"></i>
+        </a>
+        <div class="redes">
+                <a href="#" onclick="return false"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" onclick="return false"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" onclick="return false"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" onclick="return false"><i class="fa-brands fa-twitch"></i></a>
+                <a href="#" onclick="return false"><i class="fa-brands fa-discord"></i></a>
+            </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
